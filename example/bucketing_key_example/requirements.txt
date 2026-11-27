@@ -1,0 +1,5 @@
+# The provider itself is imported from this checkout (see main.py), only its dependencies are needed.
+openfeature_sdk==0.8.3
+splitio_client>=10.5.1
+# CA bundle for the streaming connection on interpreters without one (see ensure_ca_bundle in main.py)
+certifi
